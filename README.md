@@ -16,6 +16,13 @@ A single-page, responsive "link-in-bio" tool that allows users to manage their s
 
 ## Getting Started
 1. Clone the repository.
-2. Run `npm install` (once dependencies are defined).
+2. Run `npm install` to install dependencies.
 3. Set up your `.env` file based on `.env.example`.
 4. Start the server with `npm start`.
+
+## Development
+- Run `npm run dev` to start the server with **nodemon** (auto-restarts on file changes).
+
+## Testing
+- Run `npx jest` to execute all unit tests.
+- Tests are located in the `/tests` directory.
