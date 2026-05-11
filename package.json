@@ -1,0 +1,22 @@
+{
+  "name": "link_in_bio",
+  "version": "1.0.0",
+  "description": "A responsive link-in-bio page with a password-protected admin dashboard.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdelrhmanshokr/Link-in-Bio.git"
+  },
+  "keywords": [],
+  "author": "Abdelrhman Shokr",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/abdelrhmanshokr/Link-in-Bio/issues"
+  },
+  "homepage": "https://github.com/abdelrhmanshokr/Link-in-Bio#readme"
+}
